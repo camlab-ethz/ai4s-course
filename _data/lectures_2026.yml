@@ -104,3 +104,111 @@
   readings:
     - '<a href="https://arxiv.org/abs/2305.19913">Representation Equivalent Neural Operators: a Framework for Alias-free Operator Learning</a> <br/>'
     - <a href="https://arxiv.org/abs/2302.01178">Convolutional Neural Operators for robust and accurate learning of PDEs</a> <br/>
+
+# --- Weeks 7-12 synced from Moodle on 2026-12-02. DRAFT topics/readings: written from the slides, please review. ---
+
+- date: 10/29
+  title: >
+    Week 7 <strong>Operator Learning — ReNO and CNO</strong>
+    <a href="AISE26Lect7.pdf">[slides]</a>
+    <a href="https://ethz.zoom.us/rec/share/IbalWEEzU1BPTgWdPwCmDgjB76_59YBMVL53UEEs3-IWE6nW-mORL5E1sJu2z45U.LHTtziohttuSL0z4" target="_blank">[video]</a>
+  slides:
+  topics:
+    - "Recap: discretize-then-learn and FNO do not generalize across grid resolutions; aliasing is the cause"
+    - "Representation equivalent neural operators (ReNO): zero aliasing error, checked layer by layer"
+    - "CNNs and FNOs are not ReNOs; pointwise nonlinearities introduce aliasing"
+    - "Convolutional neural operators (CNO): continuous convolutions on bandlimited functions, with up- and downsampling around the activation"
+    - "CNO is built as a modified operator U-Net and has a universal approximation theorem"
+    - "Benchmarks (Navier–Stokes, Poisson, transport, compressible Euler): CNO is accurate in-distribution and out-of-distribution, and resolution independent"
+    - "Open question: models scale as N^-α with small α, so can other architectures scale better?"
+  readings:
+    - '<a href="https://arxiv.org/abs/2305.19913">Representation Equivalent Neural Operators: a Framework for Alias-free Operator Learning</a> <br/>'
+    - '<a href="https://arxiv.org/abs/2302.01178">Convolutional Neural Operators for robust and accurate learning of PDEs</a> <br/>'
+
+- date: 11/5
+  title: >
+    Week 8 <strong>Operator Learning — Operator Transformer</strong>
+    <a href="AISE26Lect8.pdf">[slides]</a>
+    <a href="https://ethz.zoom.us/rec/share/Ev-0tsd-Uu7Gsv2w7n5VJ7fzuHqLv8YJ-4PWyjq25m7zFPB1FNvlcwEESH6VHSGB.zfJGkljtwPlfA60g" target="_blank">[video]</a>
+  slides:
+  topics:
+    - "Recap of FNO and CNO as linear kernel neural operators, and how they scale with data"
+    - "Why transformers: scaling behaviour in language modeling suggests moving to attention"
+    - "Self-attention and multi-head attention, and their operator limit as a nonlinear kernel operator"
+    - "Operator transformer block: layer normalization, pointwise MLP, residuals, and positional encodings"
+    - "Attention cost is quadratic in the number of tokens, which is infeasible for 2D and 3D inputs"
+    - "Vision transformers with patch embeddings and windowed attention reduce the cost"
+    - "scOT, the scalable operator transformer, compared with CNO and FNO on PDEGym tasks (Poisson, Helmholtz, wave, Navier–Stokes)"
+  readings:
+    - '<a href="https://arxiv.org/abs/1706.03762">Attention Is All You Need</a> <br/>'
+    - '<a href="https://arxiv.org/abs/2010.11929">An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale</a> <br/>'
+    - '<a href="https://arxiv.org/abs/2103.14030">Swin Transformer: Hierarchical Vision Transformer using Shifted Windows</a> <br/>'
+    - '<a href="https://arxiv.org/abs/2405.19101">Poseidon: Efficient Foundation Models for PDEs</a> <br/>'
+
+- date: 11/12
+  title: >
+    Week 9 <strong>Operator Learning — Graph-based Model</strong>
+    <a href="AISE26Lect9.pdf">[slides]</a>
+    <a href="https://ethz.zoom.us/rec/share/LBUCRAZu9XMi5rHJaEMnbYl_cEaHl4DDtXsg3aC72cGykF0dc3Z1oP7pJK5RqJQ_.k-0boyETEbOMcOfG" target="_blank">[video]</a>
+  slides:
+  topics:
+    - "PDEs on arbitrary domains: masking on Cartesian grids versus meshes and point clouds"
+    - "Graph-structured data and the basics of graphs"
+    - "Graph neural networks as message passing, with GCN and GAT as examples"
+    - "RIGNO, a graph neural operator for PDEs on arbitrary domains, compared with FNO-DSE, GeoFNO, and GINO"
+    - "Limits of GNNs in cost and accuracy, and the idea of combining graphs with transformers"
+    - "GAOT, the geometry aware operator transformer: multiscale attentional graph encoder (MAGNO), transformer processor, and decoder"
+    - "Large-scale results on industrial 3D benchmarks (DrivAerNet++, DrivAerML, NASA CRM)"
+  readings:
+    - '<a href="https://arxiv.org/abs/1609.02907">Semi-Supervised Classification with Graph Convolutional Networks</a> <br/>'
+    - '<a href="https://arxiv.org/abs/1710.10903">Graph Attention Networks</a> <br/>'
+    - '<a href="https://arxiv.org/abs/2501.19205">RIGNO: A Graph-based framework for robust and accurate operator learning for PDEs on arbitrary domains</a> <br/>'
+    - '<a href="https://arxiv.org/abs/2505.18781">Geometry Aware Operator Transformer as an Efficient and Accurate Neural Surrogate for PDEs on Arbitrary Domains</a> <br/>'
+
+- date: 11/19
+  title: >
+    Week 10 <strong>Operator Learning — GAOT</strong>
+    <a href="AISE26Lect10.pdf">[slides]</a>
+    <a href="https://ethz.zoom.us/rec/share/J7l4QCQ7t1irIXcOENa9QVSQN9ho2x5N-ag4r16JLFP_pOlt7CwREvpU9UesYp4n.KGt-NsEu99mcjpBL" target="_blank">[video]</a>
+  slides:
+  topics:
+    - "Recap: GNN-based operator learning (RIGNO) and why graphs plus transformers help"
+    - "GAOT in detail: encoder, processor, decoder, and flexibility with respect to domain geometry"
+    - "Accuracy, robustness, and efficiency of GAOT, and results on large 3D benchmarks"
+    - "Operator learning for time-dependent PDEs: autoregressive evaluation and lead time as an input channel"
+    - "Training strategies: one-at-a-time versus all2all training"
+    - "Shear-layer results: error versus time, out-of-distribution time levels, and different inference and training strategies"
+  readings:
+    - '<a href="https://arxiv.org/abs/2505.18781">Geometry Aware Operator Transformer as an Efficient and Accurate Neural Surrogate for PDEs on Arbitrary Domains</a> <br/>'
+    - '<a href="https://arxiv.org/abs/2405.19101">Poseidon: Efficient Foundation Models for PDEs</a> <br/>'
+
+- date: 11/26
+  title: >
+    Week 11 <strong>Generative Model for PDE — GenCFD</strong>
+    <a href="AISE26Lect11.pdf">[slides]</a>
+    <a href="https://ethz.zoom.us/rec/share/KhJ_Rdnhsah2OMkPabHsN8seXGinXhu65X9fK8qzPuRz7cX_heYX6MMUrcDsnxJI.JOuFJG2E8YhMV3YR" target="_blank">[video]</a>
+  slides:
+  topics:
+    - "Caveat: PDEs with chaotic, multiscale solutions such as 3-D Navier–Stokes (Taylor–Green vortex)"
+    - "Why deterministic neural networks fail here: insensitivity to the input, and statistical solutions as the right target"
+    - "Generative AI and conditional score-based diffusion models"
+    - "GenCFD algorithm and why learning the conditional distribution works"
+    - "Taylor–Green results: kinetic energy and vorticity samples, mean, variance, point pdfs, and spectra"
+    - "Real-world flows and perspectives for multiscale PDEs"
+  readings:
+    - '<a href="https://arxiv.org/abs/2409.18359">Generative AI for fast and accurate statistical computation of fluids</a> <br/>'
+
+- date: 12/3
+  title: >
+    Week 12 <strong>Foundation Models of PDEs</strong>
+    <a href="AISE26Lect12.pdf">[slides]</a>
+  slides:
+  topics:
+    - "Recap of GenCFD and its results on multiscale flows"
+    - "The remaining caveat: one model per PDE and dataset, and why foundation models are the way forward"
+    - "What a PDE foundation model should look like, and whether it can work"
+    - "Poseidon: scOT backbone with all2all pretraining on diverse PDE data, and finetuning on 15 downstream PDEGym tasks"
+    - "Deep dives on compressible Euler, Allen–Cahn, and Poisson: scaling with data and model size, and what is learnt in pretraining"
+    - "Ongoing work at CAMLab on multimodal, multiphysics foundation models for PDEs, and course summary"
+  readings:
+    - '<a href="https://arxiv.org/abs/2405.19101">Poseidon: Efficient Foundation Models for PDEs</a> <br/>'
