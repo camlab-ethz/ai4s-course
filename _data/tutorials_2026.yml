@@ -35,3 +35,35 @@
   exercise_url: https://colab.research.google.com/drive/1SLWvaeSnKnAMX9Md8SAAaJtAmuUNSSRi?usp=sharing
   solutions_url: https://colab.research.google.com/drive/1DBZW3AYwzQaxUoXjRxNQml7ClUQFJCR9?usp=sharing
   materials_url: /fall2026/schedule/FourierNeuralOperator.pdf
+
+# --- Tutorials 6-10 synced from Moodle on 2026-12-02. T7 has no slides; T8-T10 have no solutions on Moodle. ---
+- date: 11/2
+  topics:
+    Convolutional Neural Operators
+  exercise_url: https://colab.research.google.com/drive/1rPTgUpxaNqm-J4opZaEMsFJ-aXoPEyOL?usp=sharing
+  solutions_url: https://colab.research.google.com/drive/1roAho1RnMotmLF5EeK4D8lLTibgqscFC?usp=sharing
+  materials_url: /fall2026/schedule/Tutorial6_CNO.pdf
+
+- date: 11/9
+  topics:
+    Vision Transformer
+  exercise_url: https://colab.research.google.com/drive/1k0Yy0wyklBtCdjn00YVXFk3DNqNcJByw?usp=sharing
+  solutions_url: https://colab.research.google.com/drive/1_VgQBG3hb1HZbWemaYiwL-Tvmf4HnVx5?usp=sharing
+
+- date: 11/16
+  topics:
+    Graph Neural Networks
+  exercise_url: https://colab.research.google.com/drive/1COkEWIImS-Ov7VxMMomHccyU129-_zsr?usp=sharing
+  materials_url: /fall2026/schedule/Tutorial_8_GNN_for_PDEs.pdf
+
+- date: 11/23
+  topics:
+    Geometry-Aware Operator Transformer
+  exercise_url: https://colab.research.google.com/drive/14yz--Upmy7IlJ-ACcbpL6yA3tSQhuJ-b?usp=sharing
+  materials_url: /fall2026/schedule/Tutorial_9_GAOT.pdf
+
+- date: 11/30
+  topics:
+    Differentiable Programming
+  exercise_url: https://github.com/camlab-ethz/TensorMesh/tree/main/notebooks
+  materials_url: /fall2026/schedule/lecture-10-differentiable_programming.pdf
