@@ -1,12 +1,13 @@
 # Tutorial schedule for Fall 2026.
 # Schema matches tutorials_2025.yml:
-# - date, topics, exercise_url, solutions_url, materials_url
+# - date, topics, exercise_url, solutions_url, materials_url, video_url
 - date: 9/21
   topics:
     Function Approximation with PyTorch
   exercise_url: https://colab.research.google.com/drive/1aYROtLJQ8wS8Xa5XDNf9Q9TmgWIrCaW4
   solutions_url: https://colab.research.google.com/drive/1aTJkpZIilMcW7f5w6W8ylYH68pREzNoZ
   materials_url: /fall2026/schedule/Tutorial1-Pytorch.pdf
+  video_url: https://ethz.zoom.us/rec/play/pizbbHcSLnRPLsKfaq5VQOUebkLT3mUEWOOyxpJNlttop01_EcigdBfXi5-GmyG9aB5npL3HqDUIZ3Lk.29_tH_t3vb3kGGbQ?autoplay=true&startTime=1789985291000
 
 - date: 9/28
   topics:
@@ -14,6 +15,7 @@
   exercise_url: https://colab.research.google.com/drive/1Qd4LkQpoHYtMV717kqMo7R5lJ4x3cz72
   solutions_url: https://colab.research.google.com/drive/1rjQ9bUqWn77pL4V54ukXGCcjENeDBEC9
   materials_url: /fall2026/schedule/Tutorial2-CNN.pdf
+  video_url: https://ethz.zoom.us/rec/share/1R5Ai4LAY6EEjvdBNepfYY_9-n4r2pgqunEt3FKGywHJ5PejVNEHk3pAKqZhGr-O.9imPBXGFMVs-Xbvv
 
 - date: 10/5
   topics:
@@ -21,6 +23,7 @@
   exercise_url: https://colab.research.google.com/drive/1PEvUzwIDzB1EmHzcU5MkCLLseHMsuI4s?usp=sharing
   solutions_url: https://drive.google.com/file/d/1d3C1nMYLacEgTVOx0Wfc4RVj0Mb7rRBl/view
   materials_url: /fall2026/schedule/Tutorial3_slides.pdf
+  video_url: https://ethz.zoom.us/rec/share/xHazR6lPohNiCqzPuI6Ss5oMxF12uTdiSgsl6eOOiPgWeLd7kQX2sx1IJWOdq8v3.TDkh2MdvMZqGiip-
 
 - date: 10/12
   topics:
@@ -28,6 +31,7 @@
   exercise_url: https://colab.research.google.com/drive/1bLKRQj7ng2UwhWeHD2vpDVbrOHd0ExPi?usp=sharing
   solutions_url: https://colab.research.google.com/drive/1i0E0uRuKWYvXWmy60iAfDpsjF3Db9ofk?usp=sharing
   materials_url: /fall2026/schedule/InversePINNs_slides.pdf
+  video_url: https://ethz.zoom.us/rec/share/ahjNjIvkA6aM2_mMLxKc5vaDZC1EMI8sRvH343kg-ymP3LxmREAUk8p0--H2G3_s.qblNQDGKwOexfad2
 
 - date: 10/19
   topics:
@@ -35,6 +39,7 @@
   exercise_url: https://colab.research.google.com/drive/1SLWvaeSnKnAMX9Md8SAAaJtAmuUNSSRi?usp=sharing
   solutions_url: https://colab.research.google.com/drive/1DBZW3AYwzQaxUoXjRxNQml7ClUQFJCR9?usp=sharing
   materials_url: /fall2026/schedule/FourierNeuralOperator.pdf
+  video_url: https://ethz.zoom.us/rec/share/jJepY8WzYY9B52mO65xcq36wLo3tY13DhTnhU-XN6r2FtUhtvZhLn9Y5kqDh3MWN.CT4nbqFmCihQj7pL
 
 # --- Tutorials 6-10 synced from Moodle on 2026-12-02. T7 has no slides; T8-T10 have no solutions on Moodle. ---
 - date: 11/2
@@ -43,27 +48,32 @@
   exercise_url: https://colab.research.google.com/drive/1rPTgUpxaNqm-J4opZaEMsFJ-aXoPEyOL?usp=sharing
   solutions_url: https://colab.research.google.com/drive/1roAho1RnMotmLF5EeK4D8lLTibgqscFC?usp=sharing
   materials_url: /fall2026/schedule/Tutorial6_CNO.pdf
+  video_url: https://ethz.zoom.us/rec/share/SlZp4yVP7ZduW-uD3IpNpK8k6o9_EZjQISj05YJtzN-NHNrEgy-U6WYN9m33U1TX.9k_0rUjgLo-9FCII?startTime=1793618037000
 
 - date: 11/9
   topics:
     Vision Transformer
   exercise_url: https://colab.research.google.com/drive/1k0Yy0wyklBtCdjn00YVXFk3DNqNcJByw?usp=sharing
   solutions_url: https://colab.research.google.com/drive/1_VgQBG3hb1HZbWemaYiwL-Tvmf4HnVx5?usp=sharing
+  video_url: https://ethz.zoom.us/rec/share/jV-YPJMjyhIbJ6uw2s0kgu0uJAENcxc0UmjAogWianiaOEl0w8bVQvZj_U0UWBM6.5rfFofFkvryVk-V9
 
 - date: 11/16
   topics:
     Graph Neural Networks
   exercise_url: https://colab.research.google.com/drive/1COkEWIImS-Ov7VxMMomHccyU129-_zsr?usp=sharing
   materials_url: /fall2026/schedule/Tutorial_8_GNN_for_PDEs.pdf
+  video_url: https://ethz.zoom.us/rec/share/lrW-3BsUFVl1bvBdFeFcBE9JUj_CwT7EcXCvBO9lTdota_7cjnSiuR22ZmogmvaC._RQZZqw0zopJs9vI
 
 - date: 11/23
   topics:
     Geometry-Aware Operator Transformer
   exercise_url: https://colab.research.google.com/drive/14yz--Upmy7IlJ-ACcbpL6yA3tSQhuJ-b?usp=sharing
   materials_url: /fall2026/schedule/Tutorial_9_GAOT.pdf
+  video_url: https://ethz.zoom.us/rec/share/dAcgAVfg99aD-qCBNOaO2voCLEiL9y-fo5n9qZU4qtBZfwgkgAfqB7jhFV8Thixa.7s6D_VKBwzv8_qYD
 
 - date: 11/30
   topics:
     Differentiable Programming
   exercise_url: https://github.com/camlab-ethz/TensorMesh/tree/main/notebooks
   materials_url: /fall2026/schedule/lecture-10-differentiable_programming.pdf
+  video_url: https://ethz.zoom.us/rec/share/jXBbp1FrquQFLo88WxEuAYzkKb3uzrBV-i7qvfJW95c30mT2d3X4oCGihcXVVYfH.cSWO9kNFbHHoYDXd
