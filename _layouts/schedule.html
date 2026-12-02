@@ -73,6 +73,9 @@ layout: default
                   {{ item.topics }}
                 {% endif %}
               {% endif %}
+              {% if item.video_url %}
+                <a href="{{ item.video_url }}" target="_blank">[video]</a>
+              {% endif %}
             </td>
             <td>
               {% if item.exercise_url %}
