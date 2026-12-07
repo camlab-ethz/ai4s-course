@@ -77,3 +77,11 @@
   exercise_url: https://github.com/camlab-ethz/TensorMesh/tree/main/notebooks
   materials_url: /fall2026/schedule/lecture-10-differentiable_programming.pdf
   video_url: https://ethz.zoom.us/rec/share/jXBbp1FrquQFLo88WxEuAYzkKb3uzrBV-i7qvfJW95c30mT2d3X4oCGihcXVVYfH.cSWO9kNFbHHoYDXd
+
+# --- Tutorial 11 synced from Moodle on 2026-12-07. ---
+- date: 12/7
+  topics:
+    Diffusion Models
+  exercise_url: https://colab.research.google.com/drive/1Yxus2EXuiJgnQOIECW7SvuVtM2sO0zxQ?usp=sharing
+  materials_url: /fall2026/schedule/Tutorial_11_Diffusion.pdf
+  video_url: https://ethz.zoom.us/rec/share/4eecXBtmSRSbs8QXt8-CAb5Uss13lEfFDJeWuaqnIf1IHMaQRKMtM1y13FAklG2K.tePq5xIRqp1vnbkN?startTime=1796641967000

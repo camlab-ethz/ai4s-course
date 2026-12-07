@@ -202,6 +202,7 @@
   title: >
     Week 12 <strong>Foundation Models of PDEs</strong>
     <a href="AISE26Lect12.pdf">[slides]</a>
+    <a href="https://ethz.zoom.us/rec/share/XN06m9q87AyI3PaCugD6HqsUcT21zs-rNi-6zoZbiNNUbRF97-HjdpzbILsrTbvi.VBEcuEmMDHmCTjJm?startTime=1796289243000" target="_blank">[video]</a>
   slides:
   topics:
     - "Recap of GenCFD and its results on multiscale flows"
