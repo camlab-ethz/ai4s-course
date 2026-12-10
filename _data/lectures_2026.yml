@@ -213,3 +213,26 @@
     - "Ongoing work at CAMLab on multimodal, multiphysics foundation models for PDEs, and course summary"
   readings:
     - '<a href="https://arxiv.org/abs/2405.19101">Poseidon: Efficient Foundation Models for PDEs</a> <br/>'
+
+# --- Week 13 synced from Moodle on 2026-12-10. DRAFT topics/readings: written from the slides, please review. ---
+- date: 12/10
+  title: >
+    Week 13 <strong>AI in Chemistry and Biology</strong>
+    <a href="AISE26Lect13.pdf">[slides]</a>
+    <a href="https://ethz.zoom.us/rec/share/nMfbnyAFVCZCH7mMP3p9QJ_nkrV46Hw2zqc80f0wAPfuvjxwU7uMSVvRUv9dLUib.9TKF0VALj4Y_psFb?startTime=1796893721000" target="_blank">[video]</a>
+  slides:
+  topics:
+    - "Proteins and small molecules, and the challenges of engineering them in a combinatorial sequence space"
+    - "Data challenges in machine learning for biology: scarce and noisy labels, missing negatives, static snapshots, and selection bias and redundancy"
+    - "Sequence-based models: amino acid sequences and SMILES as language, protein language models (ESM) trained by masked language modeling, and closed-loop protein optimization"
+    - "AI virtual cell models (AIVCs), from mechanistic simulators to foundation models such as CellGemma, and their open challenges"
+    - "Protein structure prediction: AlphaFold2 (Evoformer, structure module, recycling) and ESM2 with a folding head that needs no multiple sequence alignment"
+    - "Co-folding of biomolecular assemblies (RoseTTAFold All-Atom, AlphaFold3) and evidence that these models rely on learned structural patterns rather than physics"
+    - "Structure-based models: 3D-CNNs on voxelized structures, and graphs and graph neural networks with message passing"
+  readings:
+    - '<a href="https://www.pnas.org/doi/10.1073/pnas.2016239118">Biological structure and function emerge from scaling unsupervised learning to 250 million protein sequences</a> <br/>'
+    - '<a href="https://doi.org/10.1016/j.cell.2024.11.015">How to build the virtual cell with artificial intelligence: Priorities and opportunities</a> <br/>'
+    - '<a href="https://www.nature.com/articles/s41586-021-03819-2">Highly accurate protein structure prediction with AlphaFold</a> <br/>'
+    - '<a href="https://www.science.org/doi/10.1126/science.ade2574">Evolutionary-scale prediction of atomic-level protein structure with a language model</a> <br/>'
+    - '<a href="https://www.nature.com/articles/s41586-024-07487-w">Accurate structure prediction of biomolecular interactions with AlphaFold 3</a> <br/>'
+    - '<a href="https://distill.pub/2021/gnn-intro/">A Gentle Introduction to Graph Neural Networks</a> <br/>'
