@@ -83,5 +83,14 @@
   topics:
     Diffusion Models
   exercise_url: https://colab.research.google.com/drive/1Yxus2EXuiJgnQOIECW7SvuVtM2sO0zxQ?usp=sharing
+  solutions_url: https://colab.research.google.com/drive/1MARFMX50kj5DQ8uUHUfcVBTvQMLPGq8I?usp=sharing
   materials_url: /fall2026/schedule/Tutorial_11_Diffusion.pdf
   video_url: https://ethz.zoom.us/rec/share/4eecXBtmSRSbs8QXt8-CAb5Uss13lEfFDJeWuaqnIf1IHMaQRKMtM1y13FAklG2K.tePq5xIRqp1vnbkN?startTime=1796641967000
+
+# --- Tutorial 12 synced from Moodle on 2026-12-17. No solution on Moodle. ---
+- date: 12/14
+  topics:
+    Transfer Learning
+  exercise_url: https://colab.research.google.com/drive/1DiCV_MpXuH00l9mI8GqvLplPz3vvlnD4?usp=sharing
+  materials_url: /fall2026/schedule/Tutorial_12_Transfer_Learning.pdf
+  video_url: https://ethz.zoom.us/rec/share/yieJRWiqMjVqWYJzEQpyWQx0Zwv0_bHBNkBdTXCdE5Lb8Idk9xr3PQZaT4uOrzIb.eDiHUZ3a_lzKOfsm
