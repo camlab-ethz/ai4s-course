@@ -236,3 +236,26 @@
     - '<a href="https://www.science.org/doi/10.1126/science.ade2574">Evolutionary-scale prediction of atomic-level protein structure with a language model</a> <br/>'
     - '<a href="https://www.nature.com/articles/s41586-024-07487-w">Accurate structure prediction of biomolecular interactions with AlphaFold 3</a> <br/>'
     - '<a href="https://distill.pub/2021/gnn-intro/">A Gentle Introduction to Graph Neural Networks</a> <br/>'
+
+# --- Week 14 synced from Moodle on 2026-12-17. DRAFT topics/readings: written from the slides, please review. ---
+- date: 12/17
+  title: >
+    Week 14 <strong>AI in Chemistry and Biology 2</strong>
+    <a href="AISE26Lect14.pdf">[slides]</a>
+    <a href="https://ethz.zoom.us/rec/share/lWbH65RPpWGDfXuO2d7Gg_MPtQxy4acOahcg8QjRdwlsUl7YMTpBqizluakrPWMD.UViW_pWVSBwyuSfX?pageType=web" target="_blank">[video]</a>
+  slides:
+  topics:
+    - "Recap of proteins, small molecules, structure-based models, and graph neural networks"
+    - "Antibiotic discovery with GNNs: graph-level classification of antibacterial activity, which led to the discovery of halicin"
+    - "Structure-based scoring functions for protein–ligand binding, with GEMS as a GNN example, and how pocket bias, data leakage, and distribution shift affect ML scoring functions compared with AutoDock Vina"
+    - "Machine learning potentials: radius-graph message-passing networks that predict energies and atomic forces for molecular dynamics, and their open challenges"
+    - "Generative AI for de novo design of small-molecule binders: diffusion models and DiffSBDD, which generates ligands conditioned on a protein pocket"
+    - "De novo protein design: RFdiffusion generates protein backbones from noise, with and without conditioning on motifs or topologies"
+    - "ProteinMPNN for inverse folding: a graph encoder and autoregressive decoder design sequences for a given backbone, optionally keeping motif residues fixed"
+  readings:
+    - '<a href="https://doi.org/10.1016/j.cell.2020.01.021">A Deep Learning Approach to Antibiotic Discovery</a> <br/>'
+    - '<a href="https://www.nature.com/articles/s42256-025-01124-5">Resolving data bias improves generalization in binding affinity prediction</a> <br/>'
+    - '<a href="https://arxiv.org/abs/2208.11970">Understanding Diffusion Models: A Unified Perspective</a> <br/>'
+    - '<a href="https://doi.org/10.1038/s43588-024-00737-x">Structure-based drug design with equivariant diffusion models</a> <br/>'
+    - '<a href="https://www.nature.com/articles/s41586-023-06415-8">De novo design of protein structure and function with RFdiffusion</a> <br/>'
+    - '<a href="https://www.science.org/doi/10.1126/science.add2187">Robust deep learning-based protein sequence design using ProteinMPNN</a> <br/>'
